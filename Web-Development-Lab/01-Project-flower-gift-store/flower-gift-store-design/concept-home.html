@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title> Rose | Flowers &amp; gifts, personally yours</title>
+  <meta name="description" content="Choose the occasion, shape the bouquet and add a card in your own words.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/concept.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="scripts/concept-motion.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="announce">Next-day delivery on orders placed before [CUTOFF TIME]</div>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="concept-home.html"> Rose</a>
+      <nav class="site-nav" aria-label="Main">
+        <a class="nav-link" href="concept-home.html#bouquets">Shop</a>
+        <a class="nav-link" href="concept-home.html#occasions">Occasions</a>
+        <a class="nav-link" href="concept-home.html#how-it-works">How it works</a>
+        <span aria-live="off">Basket (<span class="basket-count" data-basket-count>0</span>)</span>
+      </nav>
+    </div>
+  </header>
+  <p class="visually-hidden" role="status" aria-live="polite" data-basket-status></p>
+  <main id="main">
+    <section class="container hero" aria-labelledby="hero-title">
+      <div class="hero__copy">
+        <p class="hero__eyebrow" data-reveal>Flowers &amp; gifts, personally yours</p>
+        <h1 id="hero-title" data-reveal>Say it with flowers. Finish it with your words.</h1>
+        <p class="hero__lead" data-reveal>Choose the occasion, shape the bouquet, add a card that sounds like you.</p>
+        <div class="hero__actions" data-reveal>
+          <a class="btn" href="concept-product.html">Start a gift</a>
+          <a class="btn btn--ghost" href="#bouquets">Browse bouquets</a>
+        </div>
+      </div>
+      <div class="media-slot hero__media" data-reveal><span class="media-slot__label" aria-hidden="true">Hero bouquet photo</span><img class="media-slot__img" src="assets/images/hero-bouquet.jpg" alt="A hand-tied bouquet of soft pink flowers in natural light" width="1200" height="1500" fetchpriority="high"></div>
+    </section>
+
+    <section class="container section" id="occasions" aria-labelledby="occasions-title">
+      <h2 id="occasions-title" data-reveal style="margin-bottom: var(--space-6)">Start with the moment</h2>
+      <div class="chip-row" data-reveal>
+        <a class="chip" href="#bouquets">Birthday</a><a class="chip" href="#bouquets">Anniversary</a><a class="chip" href="#bouquets">Thank you</a>
+        <a class="chip" href="#bouquets">New home</a><a class="chip" href="#bouquets">Get well soon</a><a class="chip" href="#bouquets">Just because</a>
+      </div>
+    </section>
+
+    <section class="container section" id="how-it-works" aria-labelledby="how-title">
+      <h2 id="how-title" data-reveal style="margin-bottom: var(--space-8)">A gift in three steps</h2>
+      <ol class="steps">
+        <li class="step" data-reveal><div class="step__num" aria-hidden="true">1</div><h3>Pick the occasion</h3><p>Tell us what you’re celebrating and we’ll narrow the bouquets.</p></li>
+        <li class="step" data-reveal><div class="step__num" aria-hidden="true">2</div><h3>Arrange the bouquet</h3><p>Choose a size, then add a vase, candle or chocolate.</p></li>
+        <li class="step" data-reveal><div class="step__num" aria-hidden="true">3</div><h3>Write your card</h3><p>Pick a card style and preview your message before you order.</p></li>
+      </ol>
+    </section>
+
+    <section class="container section" id="bouquets" aria-labelledby="bouquets-title">
+      <div class="section__head" data-reveal>
+        <h2 id="bouquets-title">Most loved bouquets</h2>
+      </div>
+      <ul class="product-grid">
+          <li data-reveal>
+            <article class="product-card">
+              <div class="product-card__media">
+                <a class="product-card__link" href="concept-product.html" tabindex="-1" aria-hidden="true">
+                  <div class="media-slot product-card__slot media-slot--blush"><span class="media-slot__label" aria-hidden="true">Bouquet photo</span><img class="media-slot__img" src="assets/images/bouquet-blush-garden.jpg" alt="" width="800" height="1000" loading="lazy"></div>
+                </a>
+                <div class="product-card__desc">
+                  <p class="product-card__meta">Best for Birthday</p>
+                  <p class="product-card__text">Soft pink roses and ranunculus with eucalyptus, hand-tied in recycled paper.</p>
+                </div>
+                <button class="btn btn--small product-card__add" type="button" data-add-to-basket>Quick add</button>
+              </div>
+              <div class="product-card__body">
+                <h3 class="product-card__title"><a href="concept-product.html">Blush Garden</a></h3>
+                <p class="product-card__price">From [PRICE]</p>
+              </div>
+            </article>
+          </li>
+          <li data-reveal>
+            <article class="product-card">
+              <div class="product-card__media">
+                <a class="product-card__link" href="concept-product.html" tabindex="-1" aria-hidden="true">
+                  <div class="media-slot product-card__slot"><span class="media-slot__label" aria-hidden="true">Bouquet photo</span><img class="media-slot__img" src="assets/images/bouquet-sage-cream.jpg" alt="" width="800" height="1000" loading="lazy"></div>
+                </a>
+                <div class="product-card__desc">
+                  <p class="product-card__meta">Best for Thank you</p>
+                  <p class="product-card__text">White tulips, lisianthus and olive branches for a calm, airy gift.</p>
+                </div>
+                <button class="btn btn--small product-card__add" type="button" data-add-to-basket>Quick add</button>
+              </div>
+              <div class="product-card__body">
+                <h3 class="product-card__title"><a href="concept-product.html">Sage &amp; Cream</a></h3>
+                <p class="product-card__price">From [PRICE]</p>
+              </div>
+            </article>
+          </li>
+          <li data-reveal>
+            <article class="product-card">
+              <div class="product-card__media">
+                <a class="product-card__link" href="concept-product.html" tabindex="-1" aria-hidden="true">
+                  <div class="media-slot product-card__slot media-slot--blush"><span class="media-slot__label" aria-hidden="true">Bouquet photo</span><img class="media-slot__img" src="assets/images/bouquet-morning-meadow.jpg" alt="" width="800" height="1000" loading="lazy"></div>
+                </a>
+                <div class="product-card__desc">
+                  <p class="product-card__meta">Best for Just because</p>
+                  <p class="product-card__text">Seasonal wildflowers in warm yellows and soft greens, loose and relaxed.</p>
+                </div>
+                <button class="btn btn--small product-card__add" type="button" data-add-to-basket>Quick add</button>
+              </div>
+              <div class="product-card__body">
+                <h3 class="product-card__title"><a href="concept-product.html">Morning Meadow</a></h3>
+                <p class="product-card__price">From [PRICE]</p>
+              </div>
+            </article>
+          </li>
+          <li data-reveal>
+            <article class="product-card">
+              <div class="product-card__media">
+                <a class="product-card__link" href="concept-product.html" tabindex="-1" aria-hidden="true">
+                  <div class="media-slot product-card__slot"><span class="media-slot__label" aria-hidden="true">Bouquet photo</span><img class="media-slot__img" src="assets/images/bouquet-rose-hour.jpg" alt="" width="800" height="1000" loading="lazy"></div>
+                </a>
+                <div class="product-card__desc">
+                  <p class="product-card__meta">Best for Anniversary</p>
+                  <p class="product-card__text">Garden roses in dusty pink with dried-grass accents and a satin ribbon.</p>
+                </div>
+                <button class="btn btn--small product-card__add" type="button" data-add-to-basket>Quick add</button>
+              </div>
+              <div class="product-card__body">
+                <h3 class="product-card__title"><a href="concept-product.html">Rosé Hour</a></h3>
+                <p class="product-card__price">From [PRICE]</p>
+              </div>
+            </article>
+          </li>
+      </ul>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div><span class="brand">Rose</span><p>Flowers and gifts, finished with your own words.</p></div>
+      <p>Concept design. Sample content, prices and delivery details are placeholders.</p>
+    </div>
+  </footer>
+</body>
+</html>
